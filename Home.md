@@ -1,10 +1,10 @@
 ## Welcome to the OreSat Attitude Control System Capstone wiki!
   
-# Sponsor:  
+### Sponsor:  
   
-# Adviser:  
+### Adviser:  
   
-# Team:  
+### Team:  
 Andrew Capatina  
 Chad Coates  
 Nathaniel Dusciuc  
